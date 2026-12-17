@@ -25,6 +25,7 @@
 
 ## 🚀 طريقة التشغيل
 
+
 ```bash
 # 1. شغّل Ollama
 ollama pull command-r7b-arabic
@@ -37,3 +38,17 @@ docker run -d --name n8n -p 5678:5678 docker.n8n.io/n8nio/n8n
 curl -X POST http://localhost:5678/webhook-test/support-ticket \
   -H "Content-Type: application/json" \
   -d '{"message": "الطابعة لا تعمل"}'
+```
+
+## ✅ النتائج
+
+- استقبال وتصنيف تلقائي للتذاكر باللغة العربية
+- ردود منظمة بصيغة JSON قابلة للبرمجة
+- تصعيد التذاكر الحرجة تلقائياً
+- خصوصية كاملة: البيانات لا تغادر الجهاز
+
+## 📈 التطوير المستقبلي
+
+- إضافة قاعدة معرفة (RAG) لتحسين دقة التشخيص
+- تسجيل التذاكر في SQLite
+- إشعارات Slack/Email
